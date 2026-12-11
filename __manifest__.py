@@ -4,7 +4,7 @@
 {
     "name": "Agreement",
     "summary": "Adds an agreement object",
-    "version": "18.0.1.3.0",
+    "version": "20.0.1.0.0",
     "category": "Contract",
     "author": "Akretion, "
     "Yves Goldberg (Ygol Internetwork), "
@@ -13,8 +13,8 @@
     "license": "AGPL-3",
     "depends": ["mail"],
     "data": [
-        "security/ir.model.access.csv",
         "security/agreement_security.xml",
+        "security/ir.access.csv",
         "views/agreement.xml",
         "views/agreement_type.xml",
         "views/agreement_menu.xml",

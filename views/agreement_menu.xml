@@ -25,4 +25,12 @@
         parent="agreement_menu_root"
         sequence="20"
     />
+    <menuitem
+        id="agreement_type_menu"
+        name="Agreement Types"
+        parent="agreement_setting_menu"
+        action="agreement_type_action"
+        groups="agreement.group_use_agreement_type"
+        sequence="10"
+    />
 </odoo>
